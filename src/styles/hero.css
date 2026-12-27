@@ -1,7 +1,79 @@
-h1 {
+
+.hero {
     position: relative;
-    top: 50vh;
-    transform: translateY(-50%);
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Main heading */
+.hero h1 {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
     font-size: 8vw;
     font-weight: 900;
+    text-align: center;
+    width: 100%;
+    z-index: 3;
+    margin: 0;
+}
+
+.hero p {
+    position: absolute;
+    top: 58%;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    z-index: 3;
+    width: 100%;
+}
+
+/* Floating cards */
+.hero .card {
+    position: absolute;
+    width: 20vw;
+    height: 15vh;
+    background-color: #f0f8ff32;
+    border-radius: 15px;
+    border: 1px solid #ffffff80;
+    margin: 0;
+    object-fit: cover;
+    z-index: 2;
+    transition: transform 0.4s ease, scale 0.4s ease;
+}
+
+.card.one {
+    top: 12%;
+    left: 12%;
+    transform: rotate(-12deg);
+}
+
+.card.two {
+    bottom: 10%;
+    right: 5%;
+    transform: rotate(20deg);
+}
+
+.card.three {
+    bottom: 12%;
+    left: 10%;
+    transform: rotate(8deg);
+}
+
+.card.four {
+    top: 15%;
+    right: 18%;
+    transform: rotate(-10deg);
+}
+
+.card.five {
+    top: 50%;
+    right: 2%;
+    transform: rotate(15deg);
+}
+
+.hero .card:hover {
+    z-index: 4;
+    scale: 1.05;
 }
